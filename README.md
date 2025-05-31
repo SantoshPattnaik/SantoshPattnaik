@@ -1,10 +1,10 @@
 ### Hi there 👋 Santosh Here😁😁
 
 - 🔭 I’m currently working on Hospital Management System Web Application
-- 🌱 I’m currently learning Angular, ElectronJS, React Native
-- 👯 I’m looking to collaborate on Web Development Projects
-- 🤔 I’m looking for help with Native Applications And Cybersecurity
-- 💬 Ask me about Mysql ERN stack, Windows Applications
+- 🌱 I’m currently learning Angular, ElectronJS, React Native, React Native Windows, Machine Learning using Python
+- 👯 I’m looking to collaborate on Web Development Projects and Native Application Projects
+- 🤔 I’m looking for help with Machine Learning, Deep Learning and Cybersecurity
+- 💬 Ask me about Mysql ERN stack, Typescript, PHP, Apache, Nginx, Windows Applications
 <!-- - 📫 How to reach me: ... -->
 <!-- - 😄 Pronouns: ... -->
 <!-- - ⚡ Fun fact: ... -->
